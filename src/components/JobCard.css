@@ -1,0 +1,59 @@
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.job-card:hover {
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.15);
+}
+
+.job-left {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.job-logo {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.job-info h3 {
+  margin: 0;
+}
+
+.job-info p {
+  margin: 3px 0;
+}
+
+.job-right {
+  text-align: right;
+}
+
+.job-type {
+  color: #1976d2;
+  font-size: 14px;
+}
+
+.location {
+  font-size: 14px;
+  color: gray;
+}
+
+.date {
+  font-size: 14px;
+  color: gray;
+}
